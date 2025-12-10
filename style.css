@@ -79,3 +79,27 @@ body {
         display: none;
     }
 }
+
+@media (max-width: 768px) {
+    #text-box {
+        width: 90%;
+        font-size: 48px;
+        margin: 20px auto;
+    }
+
+    #overlay {
+        font-size: 100px;
+    }
+
+    #controls {
+        flex-wrap: wrap;
+    }
+
+    #controls button {
+        margin-bottom: 10px;
+    }
+
+    #language-selector {
+        margin: 10px auto;
+    }
+}

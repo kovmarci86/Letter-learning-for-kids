@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <input type="text" id="hidden-input" style="position: absolute; top: -9999px; left: -9999px;">
     <div id="text-box"></div>
     <div id="overlay"></div>
     <div id="controls">
@@ -28,6 +29,10 @@
             <option value="ko-KR">Korean</option>
             <option value="zh-CN">Chinese (Simplified)</option>
         </select>
+    </div>
+    <div id="examples-container">
+        <input type="checkbox" id="say-examples-checkbox">
+        <label for="say-examples-checkbox">Say examples</label>
     </div>
     <script src="script.js"></script>
 </body>
